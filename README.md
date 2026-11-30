@@ -4,7 +4,7 @@ Benchmark code for the HARE dataset: an indoor CCTV video dataset for
 fall detection, recorded with four fixed cameras in a Bright-Light Session
 (colour) and a Dark Session (greyscale).
 
-- **Dataset:** https://doi.org/10.5281/zenodo.24036092 (the split CSV files are included in the dataset download)
+- **Dataset:** https://doi.org/10.5281/zenodo.24432866 (the split CSV files are included in the dataset download)
 - **Paper:** link will be added after publication
 
 ## Dataset at a glance
